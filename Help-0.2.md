@@ -1,1 +1,23 @@
-Opening a new project
+# Opening a new project
+To open a new project, click the menu button, then click new. You can choose a name for your new project and then select a template. The 3D starter project 
+
+# Opening an old project
+To choose one of your previous projects, click the menu button, then click open. All of your previous projects will appear. Select one to switch to an old project.
+
+# Making a copy
+Copies of projects are useful because you can make alterations to a project and have the ability to return to your project before the alterations. To make a copy, click the menu button, then click making a copy. You can change the name of the copy.
+
+# Renaming a project
+To rename the project you are currently working on, click the menu button, then click rename.
+
+# Saving a project
+Your project will autosave every minute. If you want to save more often, click the menu button, then click save.
+
+# Sharing a project
+To share your project, click the menu button, then click share. This generates a url that allows others to access, but not edit, your code. If the code you created is a game, check start in game mode. You can shorten the link or a make QR code for easier sharing by clicking make a short link.
+
+# Downloading a project
+To download a copy of your code, click the menu button, then click download. Your code will be in a .txt file. You can copy the code from the file back into ICE code editor.
+
+# Removing a project
+To remove a project, you must be currently working on it, so first open the project you want to remove.
