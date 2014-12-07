@@ -20,4 +20,7 @@ To share your project, click the menu button, then click share. This generates a
 To download a copy of your code, click the menu button, then click download. Your code will be in a .txt file. You can copy the code from the file back into ICE code editor.
 
 # Removing a project
-To remove a project, you must be currently working on it, so first open the project you want to remove.
+To remove a project, you must be currently working on it, so first open the project you want to remove. Then click the menu button, and then click remove. Confirm that you want to delete the project. After the project is deleted, you will no longer be able to open it.
+
+# Exporting a project
+This feature allows you to save your project so it can be imported later.
