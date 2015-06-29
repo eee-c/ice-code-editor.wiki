@@ -4,6 +4,11 @@ To open a new project, click the menu button, then click new. You can choose a n
 # Opening an old project
 To choose one of your previous projects, click the menu button, then click open. All of your previous projects will appear. Select one to switch to an old project.
 
+The most recently opened projects are listed first. That means that if you have not opened a project for a while, it will be at the bottom of the list.
+
+If you have more than 10 projects, a filter field will appear at the top of the list to help quickly find projects. Type a few letters from the name of a project and the list will shrink to include only those projects that match what you have typed.
+
+
 # Making a copy
 Copies of projects are useful because you can make alterations to a project and have the ability to return to your project before the alterations. To make a copy, click the menu button, then click making a copy. You can change the name of the copy.
 
