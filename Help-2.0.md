@@ -24,12 +24,16 @@ Your project will autosave every minute. If you want to save more often, click t
 
 # Sharing a project
 To share your project, click the menu button, then click share. This generates a url that allows others to access, but not edit, your code. If the code you created is a game, check start in game mode. You can shorten the link or a make QR code for easier sharing by clicking make a short link.
+[[images/share.png]]
 
 # Downloading a project
 To download a copy of your code, click the menu button, then click download. Your code will be in a .txt file. You can copy the code from the file back into ICE code editor.
+[[images/download.png]]
 
 # Removing a project
 To remove a project, you must be currently working on it, so first open the project you want to remove. Then click the menu button, and then click remove. Confirm that you want to delete the project. After the project is deleted, you will no longer be able to open it.
+[[images/remove.png]]
 
 # Exporting a project
 This feature allows you to save your project so it can be imported later.
+[[images/export.png]]
