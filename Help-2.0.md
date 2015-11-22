@@ -1,6 +1,6 @@
 # Opening a new project
 To open a new project, click the menu button, then click new. You can choose a name for your new project and then select a template. The 3D starter project includes the code necessary for creating 3D images and games.
-[[images/new project]]
+[[images/new_project.png]]
 
 # Opening an old project
 To choose one of your previous projects, click the menu button, then click open. All of your previous projects will appear. Select one to switch to an old project.
