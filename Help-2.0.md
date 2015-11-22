@@ -8,16 +8,19 @@ To choose one of your previous projects, click the menu button, then click open.
 The most recently opened projects are listed first. That means that if you have not opened a project for a while, it will be at the bottom of the list.
 
 If you have more than 10 projects, a filter field will appear at the top of the list to help quickly find projects. Type a few letters from the name of a project and the list will shrink to include only those projects that match what you have typed.
-
+[[images/old project.png]]
 
 # Making a copy
 Copies of projects are useful because you can make alterations to a project and have the ability to return to your project before the alterations. To make a copy, click the menu button, then click making a copy. You can change the name of the copy.
+[[images/copy.png]]
 
 # Renaming a project
 To rename the project you are currently working on, click the menu button, then click rename.
+[[images/rename.png]]
 
 # Saving a project
 Your project will autosave every minute. If you want to save more often, click the menu button, then click save.
+[[images/save.png]]
 
 # Sharing a project
 To share your project, click the menu button, then click share. This generates a url that allows others to access, but not edit, your code. If the code you created is a game, check start in game mode. You can shorten the link or a make QR code for easier sharing by clicking make a short link.
