@@ -35,7 +35,7 @@ To remove a project, you must be currently working on it, so first open the proj
 [[images/remove.png]]
 
 # Exporting a project
-This feature allows you to save your project so it can be imported later. You can periodically save versions of your project so you can return to previous versions if you make an error. It is available in ICE beta (http://gamingjs.com/ice-beta/).
+This feature allows you to save your project so it can be imported later. Snapshots of your project are saved in an export so that when it is imported you can go back to previous versions. It is available in ICE beta (http://gamingjs.com/ice-beta/).
 [[images/export.png]]
 
 # Importing a project
