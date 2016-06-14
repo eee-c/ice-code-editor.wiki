@@ -41,3 +41,7 @@ This feature allows you to save your project so it can be imported later. You ca
 # Importing a project
 This feature allows you to import projects that you had exported. 
 [[images/import.png]]
+
+# Snapshot Mode
+You can enter snapshot mode by going to [http://gamingjs.com/ice-beta/?s](http://gamingjs.com/ice-beta/?s). This mode provides an easy way to go back to previous versions of your code. Snapshots are taken every 10 minutes if you have made changes since the last snapshot. The last 20 snapshots are saved. To access snapshots click the menu button, then click open. You can then look through previous saves. To work with a snapshot click the menu button, then click make a copy. You will be taken out of snapshot mode and can edit the copy you just made.
+[[images/snapshot.png]]
